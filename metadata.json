@@ -1,0 +1,6 @@
+{
+  "name": "PMR Competition 2026",
+  "description": "A comprehensive web portal for the Red Cross Youth (PMR) Competition 2026 featuring registrations, schedules, award details, interactive quizzes, and FAQ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
